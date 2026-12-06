@@ -6,3 +6,7 @@ dist/
 coverage/
 *.tgz
 /specs
+build/
+*.log
+.env*
+!.env.example
