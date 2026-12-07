@@ -10,3 +10,5 @@ build/
 *.log
 .env*
 !.env.example
+/tests
+.vscode
